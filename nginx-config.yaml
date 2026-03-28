@@ -1,0 +1,32 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: nginx-config
+  namespace: default
+data:
+  index.html: |
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Maxwell DevOps World</title>
+    </head>
+    <body style="font-family: Arial; text-align: center;">
+
+        <h1>Welcome to Maxwell DevOps World</h1>
+
+        <h2>About Me</h2>
+        <p>
+            Hello! I am Maxwell, a DevOps enthusiast passionate about building,
+            automating, and optimizing modern infrastructure.
+        </p>
+
+        <h2>About DevOps</h2>
+        <p>
+            DevOps is a culture that combines development and operations to enable
+            continuous integration, delivery, automation, and collaboration.
+        </p>
+
+    </body>
+    </html>

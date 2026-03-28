@@ -1,0 +1,47 @@
+# --- Terraform ---
+# Local provider plugins and modules
+.terraform/
+
+# State files (NEVER commit these - they contain secrets in plain text)
+*.tfstate
+*.tfstate.*
+
+# Lock files (Optional to ignore, but usually ignored in team environments)
+.terraform.lock.hcl
+
+# Sensitive variable files
+*.tfvars
+*.tfvars.json
+
+# Override files
+override.tf
+override.tf.json
+_override.tf
+_override.tf.json
+
+# --- Kubernetes & Helm ---
+# Ignore local kubeconfigs or certificates
+kubeconfig
+*.kubeconfig
+*.pem
+*.crt
+*.key
+
+# Helm charts and temporary files
+charts/
+*.tgz
+.helm-charts/
+
+# --- Database & Secrets ---
+# Database dumps (like your tooling-db.sql)
+
+# Environment files
+.env
+.envrc
+secrets.yaml
+
+# --- System & IDE ---
+.DS_Store
+.vscode/
+.idea/
+*.log
